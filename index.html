@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa de Experiência - Dr. Geronimo</title>
+    <!-- Inclui o Tailwind CSS para estilização -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Configuração da fonte Inter para todo o documento */
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        /* Estilos adicionais para o layout horizontal dos cards */
+        .stage-card {
+            min-width: 320px; /* Largura mínima para os cards */
+            scroll-snap-align: start; /* Ajuda a centralizar os cards no scroll */
+        }
+        /* Seta indicadora feita com bordas (usando o tom do Tailwind blue-300: #93c5fd) */
+        .arrow-right {
+            width: 0;
+            height: 0;
+            border-top: 15px solid transparent;
+            border-bottom: 15px solid transparent;
+            border-left: 15px solid #93c5fd; /* blue-300 */
+        }
+        .arrow-left {
+            width: 0;
+            height: 0;
+            border-top: 15px solid transparent;
+            border-bottom: 15px solid transparent;
+            border-right: 15px solid #93c5fd; /* blue-300 */
+        }
+        /* Responsividade para o posicionamento das setas */
+        @media (min-width: 768px) {
+            .arrow-right {
+                margin-left: -1px; /* Ajuste para sobrepor a borda do card */
+            }
+            .arrow-left {
+                margin-right: -1px; /* Ajuste para sobrepor a borda do card */
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <div class="container mx-auto p-4 md:p-8">
+        <!-- Título principal -->
+        <header class="text-center mb-8 md:mb-12">
+            <h1 class="text-3xl md:text-5xl font-extrabold text-blue-800 mb-2">Mapa de Experiência da Persona Ana Paula</h1>
+            <p class="text-lg md:text-xl text-gray-600">Focado na jornada de pacientes para o Dr. Geronimo</p>
+        </header>
+
+        <!-- Seção de Objetivos e Expectativas -->
+        <section class="bg-white p-6 md:p-8 rounded-lg shadow-lg mb-8 md:mb-12 border-l-4 border-blue-500">
+            <h2 class="text-2xl md:text-3xl font-bold text-blue-700 mb-4">Objetivos e Expectativas da Ana Paula</h2>
+            <p class="text-base md:text-lg leading-relaxed">Ana Paula busca sentir-se mais jovem e disposta, recuperar a autoestima e a confiança, e ter um olhar mais aberto e expressivo. Ela procura um profissional que transmita confiança, ofereça um atendimento humanizado, e encontre uma solução eficaz e acessível para suas pálpebras. Sua jornada é marcada pela necessidade de informações claras, flexibilidade financeira e um relacionamento de confiança com o profissional.</p>
+        </section>
+
+        <!-- Seção principal da jornada com scroll horizontal em telas menores -->
+        <div class="flex overflow-x-auto snap-x snap-mandatory pb-6 space-x-4 md:space-x-0 md:grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 md:gap-4 lg:gap-6">
+            <!-- Card da etapa: Descoberta -->
+            <div class="stage-card flex flex-col items-center md:col-span-1">
+                <div class="bg-blue-600 text-white px-6 py-3 rounded-t-lg font-bold text-lg shadow-md">
+                    1. Descoberta
+                </div>
+                <div class="bg-blue-300 w-full p-6 rounded-b-lg shadow-lg flex-grow">
+                    <p class="mb-2"><strong class="font-semibold">Tempo Estimado:</strong> 1-2 semanas</p>
+                    <p class="mb-2"><strong class="font-semibold">Objetivo:</strong> Gerar consciência da solução</p>
+                    <p class="mb-2"><strong class="font-semibold">Comportamento:</strong> Pesquisa no Google e Instagram por 'blefaroplastia', 'pálpebras caídas', 'olhar cansado'. Conversa com amigas sobre o incômodo.</p>
+                    <p class="mb-2"><strong class="font-semibold">Pensando:</strong> "Será que tem solução para minhas pálpebras?", "Estou parecendo muito cansada.", "Quanto custa uma blefaroplastia?", "Será que é muito invasivo?"</p>
+                    <p class="mb-2"><strong class="font-semibold">Sentindo:</strong> Frustração, cansaço, curiosidade, esperança.</p>
+                    <p class="mb-2"><strong class="font-semibold">Pontos de Dor:</strong> Falta de informação clara e acessível, preocupação com o custo, medo de procedimentos invasivos.</p>
+                    <p class="mb-2"><strong class="font-semibold">Touch-points:</strong> Google Search, Instagram (explorar), conversas com amigas.</p>
+                    <p class="mb-0"><strong class="font-semibold">Oportunidades para o Dr. Geronimo:</strong> Conteúdo educativo sobre blefaroplastia e seus benefícios, posts sobre custo-benefício e parcelamento, depoimentos de pacientes que superaram o medo.</p>
+                </div>
+            </div>
+
+            <!-- Seta indicadora entre os cards (visível apenas em telas maiores) -->
+            <div class="hidden md:flex items-center justify-center">
+                <div class="arrow-right"></div>
+            </div>
+
+            <!-- Card da etapa: Consideração -->
+            <div class="stage-card flex flex-col items-center md:col-span-1">
+                <div class="bg-blue-600 text-white px-6 py-3 rounded-t-lg font-bold text-lg shadow-md">
+                    2. Consideração
+                </div>
+                <div class="bg-blue-300 w-full p-6 rounded-b-lg shadow-lg flex-grow">
+                    <p class="mb-2"><strong class="font-semibold">Tempo Estimado:</strong> 2-3 semanas</p>
+                    <p class="mb-2"><strong class="font-semibold">Objetivo:</strong> Posicionamento do Dr. Geronimo</p>
+                    <p class="mb-2"><strong class="font-semibold">Comportamento:</strong> Acompanha perfis de cirurgiões, lê reviews, compara antes e depois. Busca informações sobre custos e parcelamento.</p>
+                    <p class="mb-2"><strong class="font-semibold">Pensando:</strong> "Esse médico parece bom, mas será que é acessível?", "Os resultados são naturais?", "Consigo parcelar o valor?", "Será que vou conseguir conciliar a recuperação com o trabalho e a família?"</p>
+                    <p class="mb-2"><strong class="font-semibold">Sentindo:</strong> Ansiedade, dúvida, expectativa, alívio (ao encontrar opções de parcelamento).</p>
+                    <p class="mb-2"><strong class="font-semibold">Pontos de Dor:</strong> Dificuldade em comparar profissionais e preços, insegurança sobre a naturalidade dos resultados, receio de não conseguir pagar.</p>
+                    <p class="mb-2"><strong class="font-semibold">Touch-points:</strong> Instagram (perfis de médicos, stories, antes/depois), Google (reviews, sites de clínicas), WhatsApp (grupos de amigas).</p>
+                    <p class="mb-0"><strong class="font-semibold">Oportunidades para o Dr. Geronimo:</strong> Conteúdo focado em antes e depois com resultados naturais, vídeos explicando o processo de parcelamento, lives e Q&A com o Dr. Geronimo.</p>
+                </div>
+            </div>
+
+            <div class="hidden md:flex items-center justify-center">
+                <div class="arrow-right"></div>
+            </div>
+
+            <!-- Card da etapa: Conversão -->
+            <div class="stage-card flex flex-col items-center md:col-span-1">
+                <div class="bg-blue-600 text-white px-6 py-3 rounded-t-lg font-bold text-lg shadow-md">
+                    3. Conversão
+                </div>
+                <div class="bg-blue-300 w-full p-6 rounded-b-lg shadow-lg flex-grow">
+                    <p class="mb-2"><strong class="font-semibold">Tempo Estimado:</strong> 1 semana</p>
+                    <p class="mb-2"><strong class="font-semibold">Objetivo:</strong> Validação e decisão</p>
+                    <p class="mb-2"><strong class="font-semibold">Comportamento:</strong> Entra em contato via WhatsApp ou formulário no site. Tira dúvidas sobre o procedimento e pagamento.</p>
+                    <p class="mb-2"><strong class="font-semibold">Pensando:</strong> "Vou conseguir um horário que se encaixe na minha rotina?", "Será que o Dr. Geronimo é tão bom quanto parece?", "E se eu não gostar do resultado?"</p>
+                    <p class="mb-2"><strong class="font-semibold">Sentindo:</strong> Nervosismo, esperança, alívio (ao conseguir agendar).</p>
+                    <p class="mb-2"><strong class="font-semibold">Pontos de Dor:</strong> Dificuldade em agendar horários flexíveis, medo de não ser bem atendida, insegurança sobre a decisão final.</p>
+                    <p class="mb-2"><strong class="font-semibold">Touch-points:</strong> WhatsApp (contato direto com a clínica), site do Dr. Geronimo (formulário de contato, agendamento online).</p>
+                    <p class="mb-0"><strong class="font-semibold">Oportunidades para o Dr. Geronimo:</strong> Sistema de agendamento online intuitivo e flexível, atendimento rápido e humanizado via WhatsApp, conteúdo que reforce a confiança no Dr. Geronimo.</p>
+                </div>
+            </div>
+
+            <div class="hidden md:flex items-center justify-center">
+                <div class="arrow-right"></div>
+            </div>
+
+            <!-- Card da etapa: Compra -->
+            <div class="stage-card flex flex-col items-center md:col-span-1">
+                <div class="bg-blue-600 text-white px-6 py-3 rounded-t-lg font-bold text-lg shadow-md">
+                    4. Compra
+                </div>
+                <div class="bg-blue-300 w-full p-6 rounded-b-lg shadow-lg flex-grow">
+                    <p class="mb-2"><strong class="font-semibold">Tempo Estimado:</strong> 1 dia</p>
+                    <p class="mb-2"><strong class="font-semibold">Objetivo:</strong> Ação de agendamento/pagamento</p>
+                    <p class="mb-2"><strong class="font-semibold">Comportamento:</strong> Realiza a consulta, decide pelo procedimento e efetua o pagamento (parcelado).</p>
+                    <p class="mb-2"><strong class="font-semibold">Pensando:</strong> "Estou fazendo a escolha certa?", "Será que vai valer a pena o investimento?", "E se algo der errado?"</p>
+                    <p class="mb-2"><strong class="font-semibold">Sentindo:</strong> Medo, expectativa, confiança (no Dr. Geronimo).</p>
+                    <p class="mb-2"><strong class="font-semibold">Pontos de Dor:</strong> Ansiedade pré-cirúrgica, preocupação com a recuperação, dúvidas sobre o pós-operatório.</p>
+                    <p class="mb-2"><strong class="font-semibold">Touch-points:</strong> Consulta presencial, clínica do Dr. Geronimo, sistema de pagamento.</p>
+                    <p class="mb-0"><strong class="font-semibold">Oportunidades para o Dr. Geronimo:</strong> Acolhimento e suporte no dia do procedimento, reforçar a segurança e a experiência do Dr. Geronimo, oferecer opções de pagamento flexíveis.</p>
+                </div>
+            </div>
+
+            <div class="hidden md:flex items-center justify-center">
+                <div class="arrow-right"></div>
+            </div>
+
+            <!-- Card da etapa: Experiência Própria -->
+            <div class="stage-card flex flex-col items-center md:col-span-1">
+                <div class="bg-blue-600 text-white px-6 py-3 rounded-t-lg font-bold text-lg shadow-md">
+                    5. Experiência Própria
+                </div>
+                <div class="bg-blue-300 w-full p-6 rounded-b-lg shadow-lg flex-grow">
+                    <p class="mb-2"><strong class="font-semibold">Tempo Estimado:</strong> 1-6 meses</p>
+                    <p class="mb-2"><strong class="font-semibold">Objetivo:</strong> Impressão e recuperação</p>
+                    <p class="mb-2"><strong class="font-semibold">Comportamento:</strong> Segue as orientações médicas, realiza os retornos, acompanha a cicatrização.</p>
+                    <p class="mb-2"><strong class="font-semibold">Pensando:</strong> "Estou me recuperando bem?", "Os resultados estão aparecendo?", "Será que valeu a pena todo o esforço e investimento?"</p>
+                    <p class="mb-2"><strong class="font-semibold">Sentindo:</strong> Dor (inicial), alívio, otimismo, satisfação (com os resultados).</p>
+                    <p class="mb-2"><strong class="font-semibold">Pontos de Dor:</strong> Desconforto físico, ansiedade pela cicatrização, dúvidas sobre os cuidados.</p>
+                    <p class="mb-2"><strong class="font-semibold">Touch-points:</strong> Acompanhamento pós-operatório (consultas, WhatsApp), instruções de cuidados (material impresso/digital).</p>
+                    <p class="mb-0"><strong class="font-semibold">Oportunidades para o Dr. Geronimo:</strong> Acompanhamento proativo no pós-operatório, conteúdo sobre cuidados e dicas de recuperação, canais de comunicação abertos para dúvidas.</p>
+                </div>
+            </div>
+
+            <div class="hidden md:flex items-center justify-center">
+                <div class="arrow-right"></div>
+            </div>
+
+            <!-- Card da etapa: Experiência Compartilhada -->
+            <div class="stage-card flex flex-col items-center md:col-span-1">
+                <div class="bg-blue-600 text-white px-6 py-3 rounded-t-lg font-bold text-lg shadow-md">
+                    6. Experiência Compartilhada
+                </div>
+                <div class="bg-blue-300 w-full p-6 rounded-b-lg shadow-lg flex-grow">
+                    <p class="mb-2"><strong class="font-semibold">Tempo Estimado:</strong> Contínuo</p>
+                    <p class="mb-2"><strong class="font-semibold">Objetivo:</strong> Expressão e advocacia</p>
+                    <p class="mb-2"><strong class="font-semibold">Comportamento:</strong> Compartilha sua experiência com amigas e familiares. Pode deixar um review online ou depoimento.</p>
+                    <p class="mb-2"><strong class="font-semibold">Pensando:</strong> "Minhas amigas vão notar a diferença?", "Como posso ajudar outras pessoas que têm o mesmo problema?", "Devo indicar o Dr. Geronimo?"</p>
+                    <p class="mb-2"><strong class="font-semibold">Sentindo:</strong> Felicidade, gratidão, confiança, orgulho.</p>
+                    <p class="mb-2"><strong class="font-semibold">Pontos de Dor:</strong> Não saber como compartilhar a experiência, não ter um canal fácil para deixar depoimentos.</p>
+                    <p class="mb-2"><strong class="font-semibold">Touch-points:</strong> Conversas com amigas, redes sociais (posts pessoais), Google My Business (reviews), WhatsApp (indicações).</p>
+                    <p class="mb-0"><strong class="font-semibold">Oportunidades para o Dr. Geronimo:</strong> Incentivar depoimentos e reviews online, criar um programa de indicação, conteúdo que mostre a transformação e o impacto na vida dos pacientes.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Observações Finais -->
+        <section class="bg-white p-6 md:p-8 rounded-lg shadow-lg mt-8 md:mt-12 border-l-4 border-blue-500">
+            <h2 class="text-2xl md:text-3xl font-bold text-blue-700 mb-4">Observações Finais</h2>
+            <p class="text-base md:text-lg leading-relaxed">A jornada da Ana Paula é marcada pela busca por informações claras e acessíveis, a necessidade de flexibilidade financeira e a valorização de um atendimento humano e de confiança. O Dr. Geronimo tem a oportunidade de se destacar ao abordar esses pontos de dor e oferecer soluções que vão além do procedimento cirúrgico, construindo um relacionamento de confiança com a paciente. A ênfase na comunicação via WhatsApp e na transparência de informações será crucial para a conversão. A experiência pós-operatória e o suporte contínuo são fundamentais para a fidelização e a geração de indicações.</p>
+        </section>
+
+    </div>
+</body>
+</html>
